@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <div id="oldText">
+       <p>Klikk å se om det fugerer!</p>
+
+       <button onclick="klikk()">klikk</button>
+       
+     </div>
+<script>
+
+    let nytext;
+    nytext = 'Fungerte!';
+
+    function klikk() {
+        document.getElementById('oldText').innerHTML = /*HTML*/`
+        <div id="tilbake">Det gjorde det!<br>
+        <img src="sulten.jfif"><br>
+        <button onclick="back()">tilbake</button>
+        </div>`
+        
+    }
+    function back() {
+        document.getElementById('tilbake').innerHTML = /*HTML*/`
+        <div id="oldText">
+        <p>Klikk å se om det fugerer!</p>
+
+        <button onclick="klikk()">klikk</button>
+       
+        </div>`;
+        // spør om jeg kan hente frem div id "oldtext" isteden for å printe alt på nyttS
+    }
+    
+
+</script>
+    
+</body>
+</html>
